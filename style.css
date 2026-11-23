@@ -1,0 +1,57 @@
+:root {
+  --bg: #faf9f7; --surface: #ffffff; --ink: #18161d; --muted: #5d5868; --line: #e7e3ec;
+  --accent: #6d5dfc; --accent2: #ff5f8f; --link: #5443e0; --pill: #efecff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f0e13; --surface: #17151d; --ink: #f3f1f7; --muted: #a9a3b6; --line: #2a2733; --link: #b3a8ff; --pill: #241f3d }
+}
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif }
+a { color: var(--link); text-underline-offset: 3px }
+.wrap { max-width: 880px; margin: 0 auto; padding: 28px 16px 56px }
+
+header.site { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 19px; letter-spacing: -.01em }
+.brand img { width: 34px; height: 34px }
+nav a { color: var(--muted); text-decoration: none; font-size: 15px; margin-left: 18px }
+nav a:hover { color: var(--ink) }
+
+.hero { padding: 72px 0 32px }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px }
+h1 { font-size: clamp(38px, 7vw, 62px); line-height: 1.04; letter-spacing: -.03em; margin: 0 0 20px }
+.grad { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent }
+.lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--muted); max-width: 42ch; margin: 0 }
+
+h2 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 52px 0 14px }
+.app, .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px }
+.app { display: flex; gap: 20px; align-items: flex-start }
+.app > img { width: 84px; height: 84px; border-radius: 20px; flex: none }
+.app h3 { margin: 0; font-size: 23px; letter-spacing: -.01em }
+.app p { margin: 0 0 12px }
+.tag { font-size: 14px; color: var(--muted); margin: 2px 0 10px !important }
+.status { display: inline-block; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: var(--pill); color: var(--link) }
+.links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 16px 0 0 !important; font-size: 15px; font-weight: 600 }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 52px }
+.card h2 { margin-top: 0 }
+.card p { margin: 0 0 8px }
+.email { font-size: 19px; font-weight: 600; overflow-wrap: anywhere }
+.muted { color: var(--muted) }
+dl { margin: 0 }
+dl div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line) }
+dl div:last-child { border-bottom: 0; padding-bottom: 0 }
+dt { color: var(--muted) }
+dd { margin: 0; font-weight: 600; text-align: right }
+
+footer { margin-top: 52px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted) }
+footer p { margin: 0 }
+
+@media (max-width: 640px) {
+  .hero { padding: 44px 0 20px }
+  .grid { grid-template-columns: 1fr }
+  .app { flex-direction: column; gap: 14px }
+  .app > img { width: 72px; height: 72px; border-radius: 17px }
+  nav a { margin: 0 0 0 14px }
+}
