@@ -1,0 +1,89 @@
+/* After Hours blog: posts and the index. Loads after ../style.css, which sets the theme (colors, fonts, header, footer). */
+.post, .cta, .related, .blog-hero, .plist { max-width: 680px; margin-left: auto; margin-right: auto }
+
+/* Post header */
+.crumbs { margin: 0 0 10px; font-size: 13px; letter-spacing: .06em; text-transform: uppercase }
+.crumbs a { color: var(--muted); text-decoration: none }
+.crumbs a::before { content: "\2039\00a0" }
+.crumbs a:hover { color: var(--gold2) }
+.post h1 { font-size: clamp(34px, 7.4vw, 48px); line-height: 1.06; margin: 0 0 14px }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 22px; font-size: 13px; color: var(--muted) }
+.post .lede { font-size: clamp(21px, 3.6vw, 24px); line-height: 1.45; color: var(--ink); margin: 0 0 8px }
+
+/* Reading */
+.post p, .post li { font-size: 17px; line-height: 1.72 }
+.post p { margin: 0 0 16px }
+.post h2 { font-size: clamp(27px, 5.4vw, 32px); line-height: 1.15; margin: 48px 0 12px; scroll-margin-top: 18px }
+.post h3 { font: 600 18px/1.35 "Inter", sans-serif; color: var(--ink); margin: 28px 0 8px }
+.post ul, .post ol { padding-left: 1.35em; margin: 0 0 18px }
+.post li { margin: 0 0 9px; padding-left: .2em }
+.post li::marker { color: var(--gold); font-weight: 600 }
+.post strong { color: var(--gold2); font-weight: 600 }
+.post a { text-underline-offset: 3px; text-decoration-color: rgba(246, 220, 156, .45) }
+.post a:hover { text-decoration-color: var(--gold2) }
+.post blockquote { margin: 18px 0 20px; padding: 2px 0 2px 18px; border-left: 2px solid var(--rose) }
+.post blockquote p { font: 500 21px/1.45 "Cormorant", serif; color: var(--ink); margin: 0 0 6px }
+
+/* Heat chips, the app's three levels */
+.heat { display: inline-block; font: 600 11px/1 "Inter", sans-serif; letter-spacing: .09em; text-transform: uppercase;
+  padding: 5px 9px 4px; border-radius: 999px; border: 1px solid; white-space: nowrap; vertical-align: middle }
+.heat.flirty { color: #ffb3c7; border-color: rgba(255, 143, 177, .5); background: rgba(255, 143, 177, .08) }
+.heat.steamy { color: #ffc48f; border-color: rgba(255, 160, 90, .5); background: rgba(255, 160, 90, .08) }
+.heat.fiery { color: #ff9a8a; border-color: rgba(255, 90, 80, .55); background: rgba(255, 90, 80, .1) }
+h2 .heat, h3 .heat { margin-left: 10px; position: relative; top: -3px }
+li .heat { margin-right: 6px }
+
+/* Callouts */
+.tip { margin: 24px 0; padding: 14px 18px; border-left: 3px solid var(--gold); border-radius: 0 14px 14px 0; background: rgba(224, 184, 103, .08) }
+.tip p { margin: 0 !important }
+.tip p + p { margin-top: 8px !important }
+.app { margin: 26px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px;
+  background: linear-gradient(135deg, rgba(194, 24, 63, .22), rgba(0, 0, 0, .28)) }
+.app::before { content: "In the app"; display: block; margin-bottom: 4px; font: 600 11px/1.4 "Inter", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--gold) }
+.app p { margin: 0 !important }
+
+/* Table of contents */
+.toc { margin: 22px 0 10px; padding: 12px 18px; border: 1px solid var(--line); border-radius: 16px; background: rgba(0, 0, 0, .25) }
+.toc summary { font-size: 15px; font-weight: 600; color: var(--gold2) }
+.toc ol { margin: 10px 0 4px !important }
+.toc li { font-size: 15px !important; margin: 0 0 6px !important; line-height: 1.45 !important }
+.toc a { color: var(--ink); text-decoration: none }
+.toc a:hover { color: var(--gold2) }
+
+/* Call to action */
+.cta { display: flex; gap: 20px; align-items: flex-start; margin-top: 56px; padding: 22px; border: 1px solid var(--gold); border-radius: 22px;
+  background: radial-gradient(ellipse at 0 0, rgba(194, 24, 63, .35), rgba(0, 0, 0, .3) 70%) }
+.cta img { flex: none; border-radius: 18px; box-shadow: 0 10px 28px rgba(0, 0, 0, .45) }
+.cta p { margin: 0 0 10px }
+.kicker { margin: 0; font: 600 12px/1.4 "Inter", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--gold) }
+.cta-name { font: 400 44px/1.05 "Great Vibes", cursive; color: var(--gold2); margin: 2px 0 8px !important }
+.cta .badges { justify-content: flex-start; margin: 14px 0 0 }
+
+/* Related posts */
+.related { margin-top: 44px }
+.related h2 { margin-top: 0 }
+.rlist { display: grid; gap: 10px; margin-top: 12px }
+.rcard { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(0, 0, 0, .25); text-decoration: none; color: var(--ink) }
+.rcard strong { display: block; margin-top: 8px; font: 700 21px/1.2 "Cormorant", serif; color: var(--gold2) }
+.rcard:hover { border-color: var(--gold) }
+
+/* Index */
+.blog-hero { padding: 18px 0 8px }
+.blog-hero h1 { font-size: clamp(40px, 9vw, 58px); margin: 6px 0 10px }
+.blog-hero .lede { margin: 0 }
+.plist { display: grid; gap: 14px; margin-top: 26px }
+.pcard { display: block; padding: 18px 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(0, 0, 0, .25); text-decoration: none; color: var(--ink) }
+.pcard:hover { border-color: var(--gold) }
+.pcard .meta { margin: 0 0 10px }
+.pcard h2 { margin: 0 0 6px; font-size: 26px; line-height: 1.15 }
+.pcard p:last-child { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55 }
+
+footer p { margin: 0; color: var(--muted) }
+footer p + p { margin-top: 6px }
+
+@media (max-width: 560px) {
+  .post p, .post li { font-size: 16.5px }
+  .cta { flex-direction: column; gap: 14px; padding: 20px }
+  .cta img { width: 64px; height: 64px; border-radius: 15px }
+  .pcard h2 { font-size: 24px }
+}
