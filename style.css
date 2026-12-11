@@ -32,6 +32,9 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: u
 .app p { margin: 0 0 12px }
 .tag { font-size: 14px; color: var(--muted); margin: 2px 0 10px !important }
 .status { display: inline-block; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: var(--pill); color: var(--link) }
+.stores { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 !important }
+a.status { text-decoration: none }
+a.status:hover { text-decoration: underline }
 .links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 16px 0 0 !important; font-size: 15px; font-weight: 600 }
 
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 52px }

@@ -81,8 +81,8 @@ content whose only purpose is arousal, and a suspended account would also take d
 So posts teach and suggest; they don't narrate sex scenes. No made-up statistics or studies, adults only, nothing
 non-consensual or public, and safety tips have to be right.
 
-**When the app launches:** put the App Store and Google Play links in `STORES` at the top of
-`tools/build-blog.mjs` and rebuild; every post's call to action switches from "coming soon" to real links.
+**Store links:** `STORES` at the top of `tools/build-blog.mjs` holds the App Store and Google Play links that every
+post's call to action uses (After Hours went live on both in December 2026). Leave one empty to show "coming soon".
 
 **After publishing:** add the site to Google Search Console (free, with the business Google account) as a Domain
 property for `vibeappsllc.com`, verify it with the TXT record it gives you (add it in Cloudflare DNS), and submit
@@ -90,8 +90,8 @@ property for `vibeappsllc.com`, verify it with the TXT record it gives you (add 
 
 ## Changes to make later
 
-- **When an app goes live:** replace its "Coming soon" pill on `index.html` with App Store and Google Play links,
-  and do the same in that app's own `index.html`.
+- **When an app goes live:** replace its "Coming soon" pill on `index.html` with App Store and Google Play links
+  (see After Hours for the pattern), and do the same in that app's own `index.html`.
 - **A new app:** copy the `after-hours/` folder pattern into a new folder and add a card to the "Our apps" section.
 - **Privacy:** if any app adds analytics, crash reporting, ads, accounts or anything that sends data, update that
   app's `privacy.html` (and the store privacy labels) first, and the "no accounts, no ads and no tracking" line here.

@@ -20,7 +20,7 @@ const SRC = join(ROOT, "blog-src");
 const OUT = join(ROOT, "after-hours", "blog");
 
 /* When the app goes live, put the store links here and rebuild: every post's call to action updates. */
-const STORES = { appStore: "", googlePlay: "" };
+const STORES = { appStore: "https://apps.apple.com/app/id6839489513", googlePlay: "https://play.google.com/store/apps/details?id=com.afterhourscouples.app" };
 
 const HEATS = { flirty: "Flirty", steamy: "Steamy", fiery: "Fiery" };
 const ALLOWED = {
