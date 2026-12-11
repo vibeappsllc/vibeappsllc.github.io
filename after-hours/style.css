@@ -29,6 +29,7 @@ p, li { color: var(--ink) }
 .badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 18px 0 }
 .badge { border: 1px solid var(--gold); border-radius: 999px; padding: 9px 18px; font-size: 14px; color: var(--gold2); text-decoration: none }
 .badge.soon { opacity: .6 }
+a.badge:hover { background: rgba(255,255,255,.06) }
 details { border-bottom: 1px solid var(--line); padding: 12px 0 }
 summary { cursor: pointer; font-weight: 600 }
 footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted) }
