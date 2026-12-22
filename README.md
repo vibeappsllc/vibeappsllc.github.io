@@ -97,9 +97,9 @@ property for `vibeappsllc.com`, verify it with the TXT record it gives you (add 
 
 ## Changes to make later
 
-- **Dawnward (submitted Dec 22, 2026):** when it's approved, link the App Store (`https://apps.apple.com/app/id6850518257`)
-  and Google Play (`https://play.google.com/store/apps/details?id=com.vibeappsllc.dawnward`) on `index.html` and
-  `dawnward/index.html`, as below.
+- **Dawnward:** the App Store is linked (live Dec 22, 2026). When Google Play approves it, link
+  `https://play.google.com/store/apps/details?id=com.vibeappsllc.dawnward` on `index.html` and `dawnward/index.html`,
+  as below.
 - **When an app goes live:** replace its "Coming soon" pill on `index.html` with App Store and Google Play links
   (see After Hours for the pattern), and do the same in that app's own `index.html`.
 - **A new app:** copy the `after-hours/` folder pattern into a new folder and add a card to the "Our apps" section.
