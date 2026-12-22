@@ -28,6 +28,7 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: u
 .app, .card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px }
 .app { display: flex; gap: 20px; align-items: flex-start }
 .app > img { width: 84px; height: 84px; border-radius: 20px; flex: none }
+.app + .app { margin-top: 16px }
 .app h3 { margin: 0; font-size: 23px; letter-spacing: -.01em }
 .app p { margin: 0 0 12px }
 .tag { font-size: 14px; color: var(--muted); margin: 2px 0 10px !important }

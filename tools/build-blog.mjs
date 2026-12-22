@@ -234,6 +234,7 @@ ${footer("../")}
 /* ---------- sitemap and robots ---------- */
 const urls = [
   [`${SITE}/`], [APP], [`${APP}privacy.html`], [`${APP}terms.html`],
+  [`${SITE}/dawnward/`], [`${SITE}/dawnward/privacy.html`],
   [BLOG, posts.map((p) => p.meta.updated || p.meta.date).sort().at(-1)],
   ...posts.map((p) => [`${BLOG}${p.meta.slug}/`, p.meta.updated || p.meta.date]),
 ];

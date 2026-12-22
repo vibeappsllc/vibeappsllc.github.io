@@ -9,6 +9,7 @@ Plain static files: no cookies, no tracking, no JavaScript. Only the blog has a 
 | --- | --- |
 | `index.html`, `style.css`, `favicon.svg` | Company page: what Vibe Apps does, the app list, contact and company details |
 | `after-hours/` | After Hours support + FAQ (`index.html`), `privacy.html` and `terms.html`, with their own fonts and style |
+| `dawnward/` | Dawnward support + FAQ (`index.html`) and `privacy.html`, with their own fonts and style (terms: Apple's standard EULA) |
 | `after-hours/blog/` | The After Hours blog. **Generated**: edit `blog-src/` and rebuild, don't edit these files by hand |
 | `blog-src/` | Blog post sources, one `<slug>.html` per post |
 | `tools/build-blog.mjs` | Builds the blog, `sitemap.xml` and `robots.txt` (Node, no dependencies) |
@@ -21,6 +22,12 @@ The After Hours app links to these addresses, so don't rename or move them:
 - Support: `https://vibeappsllc.com/after-hours/`
 - Privacy Policy: `https://vibeappsllc.com/after-hours/privacy.html`
 - Terms of Use: `https://vibeappsllc.com/after-hours/terms.html`
+
+Dawnward's store listings and app link to these, so don't rename or move them either:
+
+- Support: `https://vibeappsllc.com/dawnward/`
+- Privacy Policy: `https://vibeappsllc.com/dawnward/privacy.html` (Google Play has `https://vibeappsllc.com/dawnward/privacy`,
+  the same page without `.html`)
 
 ## Publishing
 
@@ -90,6 +97,9 @@ property for `vibeappsllc.com`, verify it with the TXT record it gives you (add 
 
 ## Changes to make later
 
+- **Dawnward (submitted Dec 22, 2026):** when it's approved, link the App Store (`https://apps.apple.com/app/id6850518257`)
+  and Google Play (`https://play.google.com/store/apps/details?id=com.vibeappsllc.dawnward`) on `index.html` and
+  `dawnward/index.html`, as below.
 - **When an app goes live:** replace its "Coming soon" pill on `index.html` with App Store and Google Play links
   (see After Hours for the pattern), and do the same in that app's own `index.html`.
 - **A new app:** copy the `after-hours/` folder pattern into a new folder and add a card to the "Our apps" section.
